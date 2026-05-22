@@ -12,10 +12,10 @@ import java.util.List;
 public class BookController {
 
     private final List<Book> books = List.of(
-            new Book(1L, "The Hobbit", "J.R.R. Tolkien", "READ", 5),
-            new Book(2L, "Project Hail Mary", "Andy Weir", "READING", 4),
-            new Book(3L, "Pride and Prejudice", "Jane Austen", "WANT_TO_READ", null),
-            new Book(4L, "Klara and the Sun", "Kazuo Ishiguro", "READ", 4)
+            new Book(1L, "The Power of now", "Eckhart", "READ", 5),
+            new Book(2L, "Women at point zero", "Nawal El Saadawi", "READING", 4),
+            new Book(3L, "when the body says no", "Gabor Mate", "WANT_TO_READ", null),
+            new Book(4L, "how to change your mind", "Michael Pollan", "READ", 4)
     );
 
     @GetMapping("/books")
